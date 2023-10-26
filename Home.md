@@ -1,7 +1,7 @@
-# Hello welcome to the Luau-wiki
-here we have guids from stupid to pro
+# **Hello welcome to the Luau-wiki**
+here we have guids from stupid to pro <br>
 <br>
 **Who curates this wiki** <br>
 the two main creators are <br>
 @Maxwell317898 <br>
-[thomas put ur name here](thomas put ur profile link here) <br>
+[thomas put ur name here] <br>
