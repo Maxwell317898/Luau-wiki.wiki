@@ -2,30 +2,30 @@
 
 **Table of contents** <br>
 
-* **syntax**
+* **Syntax**
 
 * **MORE**
 
-# syntax
+# Syntax
 
 ```lua
 local part = script.parent
 part:Destroy()
 ```
-ok look the part is the script's parent 
+Ok look the part is the script's parent. 
 
-what we do is the function Destroy (Destroy is a default function) witch will destroy the part and also the script :(
+What we do is the function Destroy (Destroy is a default function) witch will destroy the part and also the script.
 
-ALSO the function when you are invoking it on a part (eg: ``script.parent``) you must separate the part and the function with a : eg: ``part:Destroy()``
+ALSO the function when you are invoking it on a part (eg: ``script.parent``) you must separate the part and the function with a : eg: ``part:Destroy()``.
 
-you do not need to do the ``local part = path.to.part.or.reference`` you can also just have a ``game.workspace.part``
+You do not need to do the ``local part = path.to.part.or.reference`` you can also just have a ``game.workspace.part``.
 
 # MORE
-ok if you want more then ok here is a list it is just that i recommend you play around with this first 
+)k, if you want more then here is a list. It is just that I recommend you play around with this first.
 ```lua
 :Destroy()
 :Clone()
-:MoveTo(pos) -- modals only i think
+:MoveTo(pos) -- models only i think
 :move(pos) -- depracticated
 :ScaleTo(perams)
 :PivotTo(perams-needed)
@@ -33,6 +33,6 @@ ok if you want more then ok here is a list it is just that i recommend you play 
 :GetPropertyChangedSignal()
 :ClearAllChildren()
 :FindFirstChild()
--- these are only small portion of all the Methods
+-- this is only a small portion of all the methods
 ```
 U NEED TO PLAY WITH THESE FIRST IN RBX STUDIO to understand
