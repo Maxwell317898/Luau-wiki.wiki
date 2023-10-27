@@ -1,7 +1,7 @@
  **Content**
 
 * **Structure of Functions** <br>
-* **Calling Functions** <br>
+* [**Calling Functions**](https://github.com/Maxwell317898/Luau-wiki/wiki/Functions#calling-functions) <br>
 * [**Why use functions?**](https://github.com/Maxwell317898/Luau-wiki/wiki/Functions#why-use-functions) <br>
 * [**Kinda complicated stuff**](https://github.com/Maxwell317898/Luau-wiki/wiki/Functions#kinda-complicated-stuff) <br>
 
