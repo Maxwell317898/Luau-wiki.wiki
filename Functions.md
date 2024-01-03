@@ -33,7 +33,7 @@ hello()
 ```
 Ok when we call a function the function must be above (or Defined) the calling being "hello()" 
 
-as we see ``hello()`` is defined and is it told to run ``print("hello")``.  functions run the code thay were told to do you call also call a function more then 1 time 
+as we see ``hello()`` is defined and is it told to run ``print("hello")``.  functions run the code they were told to do, you can also call a function more than 1 time 
 
 and the calling the bit at the bottom (line: 4) must match the part in our function in my case line: 1 after the "function" is "hello()". when it is called it Runs the code inside the function (Kinda easy right)
 
@@ -75,4 +75,4 @@ function say(what, type)
 end
 say("cool text", "W")
 ```
-When you call or set a call name with double parameters you seperate them with a " , " 
+When you call or set a call name with double parameters you separate them with a " , " 
